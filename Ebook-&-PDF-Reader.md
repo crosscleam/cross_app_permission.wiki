@@ -6,7 +6,7 @@ BY INSTALLING THE APPS ON YOUR MOBILE DEVICE, ENTERING INTO, CONNECTING TO, ACCE
 
 **Features**
 
-Ebook & PDF Reader app use READ_PHONE_STATE feature provided by mobile device is used to support more devices, If there income phone calls in the process of reading can prevent the program crashes we don't collect any infomation from user.
+Ebook & PDF Reader app use READ_PHONE_STATE feature provided by mobile device is used to support more devices, If there income phone calls in the process of reading can prevent the program crashes. we don't collect any infomation from user.
 
 **Information we collect when you use the Application**
 
