@@ -10,7 +10,7 @@ Ebook & PDF Reader app use READ_PHONE_STATE feature provided by mobile device is
 
 **Information we collect when you use the Application**
 
-You do not need to provide any Personal Information in order to download and use the Application. When you download the Application or use the Application, Website or the Services, we receive only standard Non-Personal Information that web browsers typically make available, such as the browser type, language preference, referring site, and the date and time of each visitor request. MoboTap’s purpose for collecting Non-Personal Information is to better understand how MoboTap’s visitors use the Application. From time to time, MoboTap may release Non-Personally Information in the aggregate, e.g., by publishing a report on trends in the usage of its Website.
+You do not need to provide any Personal Information in order to download and use the Application. When you download the Application or use the Application, Website or the Services, we receive only standard Non-Personal Information that web browsers typically make available, such as the browser type, language preference, referring site, and the date and time of each visitor request. 
 
 **Contact Us**
 
